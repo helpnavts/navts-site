@@ -25,4 +25,9 @@
   <url><loc>https://navts.tech/products/applications/snapmcq/support/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://navts.tech/products/applications/snapmcq/delete-account/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://navts.tech/products/applications/tiklody/</loc></url>
+  <url><loc>https://navts.tech/products/applications/vesola/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://navts.tech/products/applications/vesola/privacy/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://navts.tech/products/applications/vesola/terms/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://navts.tech/products/applications/vesola/support/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://navts.tech/products/applications/vesola/delete-account/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
