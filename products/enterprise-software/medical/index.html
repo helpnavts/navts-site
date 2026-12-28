@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Medical: clinic software that works without internet | NAVTS</title>
+<meta name="description" content="Medical by NAVTS is one app for a clinic's patients, prescriptions, medicines and money. It works with no internet, on Android phones and Windows computers. The dental clinic is built and being tested; other modules are coming soon.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#f4f1fb">
+<link rel="canonical" href="https://navts.tech/products/enterprise-software/medical/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="NAVTS"><meta property="og:title" content="Medical: the clinic keeps working when the internet doesn't"><meta property="og:description" content="One app for a clinic's patients, prescriptions, medicines and money. The dental clinic is built and being tested."><meta property="og:url" content="https://navts.tech/products/enterprise-software/medical/"><meta property="og:image" content="https://navts.tech/assets/medical/medical-og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=navts2026">
+<style>
+:root{--indigo:#4355b9;--indigo-dark:#26337f;--pale:#dee0ff;--lilac:#f4f1fb;--peach:#ffddb5;--peach-ink:#5c3900;--red:#bd1431;--body:#4d586e}
+body.md{background:#fff;overflow-x:hidden}
+.md .site-shell{overflow:clip}
+.md .nav{background:rgba(255,255,255,.94)}
+.md .nav-cta{background:var(--indigo);color:#fff;border-radius:99px;padding:12px 20px}
+.md-wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.md h1,.md h2,.md h3{font-family:Manrope,sans-serif;margin:0}
+.md-h2{font-weight:800;font-size:clamp(30px,3.9vw,48px);line-height:1.1;letter-spacing:-.045em;max-width:20ch}
+.md-p{color:var(--body);font-size:17px;line-height:1.7;margin:18px 0 0;max-width:36rem}
+.md-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;background:var(--indigo);color:#fff;padding:13px 24px;border-radius:99px;font-weight:700;font-size:15px;transition:background .2s}
+.md-btn:hover{background:var(--indigo-dark)}
+.md-link{font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:5px;text-decoration-color:rgba(11,22,48,.3)}
+.md-link:hover{text-decoration-color:currentColor}
+
+/* Hero */
+.md-hero{background:var(--lilac);padding:56px 0 84px}
+.md-crumbs{color:#5e6880;font-size:13px}.md-crumbs a:hover{text-decoration:underline}
+.md-hero-grid{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:52px;align-items:center;margin-top:34px}
+.md-hero h1{font-weight:800;font-size:clamp(38px,4.7vw,60px);line-height:1.05;letter-spacing:-.05em;max-width:13ch}
+.md-hero .md-p{font-size:18px}
+.md-status{display:flex;align-items:flex-start;gap:12px;margin:24px 0 0;font-size:15px;font-weight:600;line-height:1.5}
+.md-status i{flex:none;width:10px;height:10px;margin-top:6px;border-radius:50%;background:#e0912a}
+.md-actions{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:28px}
+
+/* The two devices */
+.demo{margin:0}
+.devices{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);gap:18px;align-items:start}
+.device{border-radius:30px;background:#0b1630;padding:9px;box-shadow:0 26px 60px rgba(38,51,127,.2)}
+.device.pc{margin-top:44px;border-radius:16px;position:relative}.device.pc .screen{border-radius:9px}
+.device.pc:after{content:"";position:absolute;left:50%;bottom:-20px;width:120px;height:20px;margin-left:-60px;background:#0b1630;clip-path:polygon(32% 0,68% 0,68% 72%,100% 72%,100% 100%,0 100%,0 72%,32% 72%)}
+.screen{background:var(--lilac);border-radius:22px;padding:16px 14px;min-height:404px;display:flex;flex-direction:column}
+.who{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:#55535f;margin:0 0 12px}
+.who b{color:var(--ink);font-weight:600}
+.screen h3{font-size:21px;font-weight:700;letter-spacing:-.03em;line-height:1.25}
+.count{display:inline-block;margin:8px 0 0;padding:3px 11px;border-radius:12px;background:var(--pale);color:#0b1a63;font-size:13px;font-weight:600}
+.label{font-size:13px;font-weight:600;color:#55535f;margin:16px 0 8px}
+.pt{background:var(--pale);color:#0b1a63;border-radius:18px;padding:14px}
+.pt-top{display:flex;gap:12px;align-items:center}
+.tok{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--indigo);color:#fff;font-weight:700;font-size:18px}
+.pt strong{display:block;font-size:17px;line-height:1.3}.pt span{font-size:13px;line-height:1.4}
+.allergy{margin:12px 0 0;padding:9px 12px;border-radius:12px;background:var(--red);color:#fff;font-size:14px;font-weight:700}
+.screen button{width:100%;min-height:46px;margin-top:12px;border:0;border-radius:24px;background:var(--indigo);color:#fff;font:600 15px "DM Sans",sans-serif;cursor:pointer}
+.screen button:hover{background:var(--indigo-dark)}
+.wait{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.wait li{display:flex;gap:10px;align-items:center;background:#fff;padding:9px 11px;border-radius:8px;font-size:14px;line-height:1.35}
+.wait li:first-child{border-radius:16px 16px 8px 8px}.wait li:last-child{border-radius:8px 8px 16px 16px}.wait li:only-child{border-radius:16px}
+.wait .tok{width:32px;height:32px;border-radius:9px;font-size:14px;background:var(--pale);color:#0b1a63}
+.wait small{display:block;color:#55535f;font-size:12px}
+.free{background:#fff;border-radius:18px;padding:24px 16px;color:#55535f;font-size:14px;line-height:1.55;text-align:center}
+.free b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
+.screen .calm{margin-top:auto;padding-top:14px;font-size:13px;color:#55535f}
+.demo figcaption{margin-top:18px;color:#5e6880;font-size:13px;line-height:1.55}
+@media(prefers-reduced-motion:no-preference){.came{animation:came .38s cubic-bezier(.2,.8,.2,1)}@keyframes came{from{opacity:0;transform:translateY(10px)}}}
+
+/* Sections */
+.md-sec{padding:96px 0}
+.md-two{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:start}
+.facts{margin:0;border-top:1px solid var(--line)}
+.facts>div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:22px;padding:19px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-weight:700;font-size:16px}.facts dd{margin:0;color:var(--body);font-size:16px;line-height:1.6}
+
+@media(min-width:981px){.md-two>div{position:sticky;top:110px}}
+
+/* No internet */
+.md-off{background:var(--indigo);color:#fff}
+.md-off .md-p{color:#e4e7ff}
+.lunch{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.lunch li{border-top:2px solid rgba(255,255,255,.4);padding-top:20px}
+.lunch time{font:700 22px Manrope,sans-serif;letter-spacing:-.03em}
+.lunch p{margin:8px 0 0;font-size:16px;line-height:1.6;color:#e4e7ff}
+.limit{margin:42px 0 0;font-size:15px;line-height:1.6;color:#e4e7ff;max-width:44rem}.limit b{color:#fff}
+
+/* The floor plan */
+.plan{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-areas:"wards wards theatre icu" "dental clinic lab scans" "dental pharmacy claims claims" "desk desk desk desk";gap:5px;margin:44px 0 0;padding:5px;background:#c9cee0;border-radius:12px;list-style:none}
+.room{background:#fff;border-radius:7px;padding:20px;min-height:136px;display:flex;flex-direction:column}
+.room h3{font-size:17px;font-weight:700;letter-spacing:-.02em}
+.room p{margin:6px 0 14px;color:var(--body);font-size:14px;line-height:1.5}
+.room em{margin-top:auto;font-style:normal;font-size:13px;font-weight:600;color:#5e6880}
+.room.built{background:var(--indigo);color:#fff}.room.built p{color:#e4e7ff}.room.built em{color:#fff}
+.room.dental h3{font-size:24px}.room.dental p{font-size:15px}
+.room.desk{background:var(--peach);color:var(--peach-ink);min-height:0}.room.desk p,.room.desk em{color:var(--peach-ink)}
+.dental{grid-area:dental}.clinic{grid-area:clinic}.pharmacy{grid-area:pharmacy}.wards{grid-area:wards}.lab{grid-area:lab}.scans{grid-area:scans}.theatre{grid-area:theatre}.icu{grid-area:icu}.claims{grid-area:claims}.desk{grid-area:desk}
+
+/* Where it stands */
+.md-stand{background:var(--lilac)}
+.stand{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:44px}
+.stand h3{font-size:20px;font-weight:700;letter-spacing:-.02em}
+.stand ul{margin:14px 0 0;padding:0;list-style:none}
+.stand li{padding:13px 0;border-top:1px solid #d9d5ea;color:var(--body);font-size:16px;line-height:1.55}
+
+/* Last */
+.md-last{background:var(--navy);color:#fff;padding:92px 0;text-align:center}
+.md-last .md-h2,.md-last .md-p{margin-left:auto;margin-right:auto}.md-last .md-p{color:#c0cce0}
+.md-last .md-actions{justify-content:center}
+.md-last .md-btn{background:#fff;color:var(--navy)}.md-last .md-btn:hover{background:var(--pale)}
+.md-last .md-link{text-decoration-color:rgba(255,255,255,.4)}
+.small{color:#a9b6cc;font-size:13px;line-height:1.7;max-width:42rem;margin:40px auto 0}
+.md .footer{max-width:none;padding:26px 32px;flex-wrap:wrap;color:#5e6880;font-size:13px;align-items:center}
+.md a:focus-visible,.md button:focus-visible{outline:3px solid #e0912a;outline-offset:3px}
+
+@media(max-width:980px){
+  .md-wrap{padding:0 26px}
+  .md-hero{padding:40px 0 64px}
+  .md-hero-grid,.md-two{grid-template-columns:minmax(0,1fr);gap:44px}
+  .md-hero h1{max-width:16ch}
+  .md-sec{padding:76px 0}
+  .plan{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"dental dental" "desk desk" "clinic pharmacy" "wards wards" "lab scans" "theatre icu" "claims claims"}
+  .lunch,.stand{grid-template-columns:minmax(0,1fr);gap:30px}
+}
+@media(max-width:620px){
+  .md-wrap{padding:0 20px}
+  .md-hero .md-p{font-size:17px}
+  .devices{grid-template-columns:minmax(0,1fr);gap:14px}
+  .device.pc{margin:0 0 20px}
+  .screen{min-height:0}
+  .md-sec{padding:64px 0}
+  .facts>div{grid-template-columns:minmax(0,1fr);gap:4px}
+  .room{padding:16px;min-height:120px}
+  .md .footer{padding:24px 20px;align-items:flex-start}
+}
+</style>
+</head>
+<body class="md">
+<a class="skip-link" href="#main">Skip to content</a><div class="site-shell">
+<header class="nav"><a class="brand" href="/" aria-label="NAVTS home"><span class="brand-mark">N</span><span>NAVTS</span></a><nav class="desktop-nav" aria-label="Primary navigation"><a href="/company/">Company</a><a href="/products/">Products</a><a href="/services/">Services</a><a href="/work/">Work</a><a href="/faq/">FAQ</a></nav><a class="nav-cta" href="/contact/">Talk to us</a><button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button></header>
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true"><div class="mobile-menu-inner"><p class="mobile-menu-kicker">Explore NAVTS</p><a href="/">Home</a><a href="/company/">Company</a><a href="/products/">Products</a><a href="/services/">Services</a><a href="/work/">Work</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a></div></div>
+<main id="main">
+
+<section class="md-hero"><div class="md-wrap">
+  <nav class="md-crumbs" aria-label="Breadcrumb"><a href="/products/">Products</a> / <a href="/products/enterprise-software/">Enterprise Software</a> / Medical</nav>
+  <div class="md-hero-grid">
+    <div>
+      <h1>Your clinic keeps working when the internet doesn’t.</h1>
+      <p class="md-p">Medical is one app for a clinic’s patients, prescriptions, medicines and money. Every phone and computer keeps its own copy, so work goes on even when the others are switched off.</p>
+      <p class="md-status"><i aria-hidden="true"></i><span>The dental clinic is built and being tested. It isn’t on sale yet.</span></p>
+      <!-- MEDICAL-SITE hero: swapped for a link to medical.navts.tech once that site is live -->
+      <div class="md-actions"><a class="md-btn" href="/contact/">Tell us about your clinic</a><a class="md-link" href="#dental">See what it does</a></div>
+    </div>
+    <figure class="demo" id="demo">
+      <div class="devices">
+        <div class="device"><div class="screen" id="deskScreen">
+          <p class="who"><b>Sister’s phone</b><span>No internet</span></p>
+          <h3>Queue</h3><div><span class="count">3 waiting</span></div>
+          <p class="label">Next in line</p>
+          <div class="pt"><div class="pt-top"><b class="tok">4</b><div><strong>Asha</strong><span>35, cleaning</span></div></div></div>
+          <p class="label">Waiting</p>
+          <ul class="wait"><li><b class="tok">5</b><span>Ravi<small>42, stitches out</small></span></li><li><b class="tok">6</b><span>Kabir<small>9, check-up</small></span></li></ul>
+        </div></div>
+        <div class="device pc"><div class="screen" id="chairScreen">
+          <p class="who"><b>Dentist’s computer</b><span>No internet</span></p>
+          <h3>The chair is free</h3><div><span class="count">3 waiting</span></div>
+          <p class="label">With you now</p>
+          <div class="free"><b>Nobody yet</b>The next patient shows here as soon as the sister sends them in.</div>
+        </div></div>
+      </div>
+      <figcaption>Press “Send in” on the sister’s phone and watch the dentist’s screen. This is a drawing of the app’s own screens, and the patients are invented.</figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<section class="md-sec" id="dental"><div class="md-wrap md-two">
+  <div>
+    <h2 class="md-h2">The dental clinic comes first.</h2>
+    <p class="md-p">It covers the whole day, from the first patient in the line to the day book at closing. The dentist writes the visit once, and the rest fills itself.</p>
+  </div>
+  <dl class="facts">
+    <div><dt>The line</dt><dd>Who is waiting, who is next and who is urgent, the same on every device.</dd></div>
+    <div><dt>The visit</dt><dd>Work done, medicines, next date and payment on one screen, with allergies always on top.</dd></div>
+    <div><dt>Prescriptions</dt><dd>Printed with the clinic’s own name and the dentist’s registration number.</dd></div>
+    <div><dt>Medicine cupboard</dt><dd>Stock goes down as medicines are given, and the app warns before anything expires.</dd></div>
+    <div><dt>Money</dt><dd>Day books and dues, filled from the visits.</dd></div>
+    <div><dt>Permissions</dt><dd>The admin decides what the sister and reception can see.</dd></div>
+    <div><dt>Not there yet</dt><dd>It has no tooth chart.</dd></div>
+  </dl>
+</div></section>
+
+<section class="md-sec md-off" id="offline"><div class="md-wrap">
+  <h2 class="md-h2">No main computer that has to stay on.</h2>
+  <p class="md-p">Devices catch up with each other over the clinic’s own Wi-Fi. The internet is needed once, to download the app and sign in.</p>
+  <ol class="lunch">
+    <li><time datetime="13:00">1:00 PM</time><p>The dentist switches off the computer and goes to lunch.</p></li>
+    <li><time datetime="13:20">1:20 PM</time><p>The sister adds two patients on a phone. Nothing else is on, and nothing stops.</p></li>
+    <li><time datetime="14:00">2:00 PM</time><p>The computer comes back on, and both patients are already in its line.</p></li>
+  </ol>
+  <p class="limit"><b>One limit:</b> work typed on a device that is now off reaches the others when that device is back on.</p>
+</div></section>
+
+<section class="md-sec" id="modules"><div class="md-wrap">
+  <h2 class="md-h2">Start with one room. Add the others as they open.</h2>
+  <p class="md-p">Each part of a clinic or hospital is a module in the same app. Only dental is built today.</p>
+  <ul class="plan">
+    <li class="room built dental"><h3>Dental clinic</h3><p>Visits, treatments, prescriptions and the medicine cupboard.</p><em>Built, in testing</em></li>
+    <li class="room clinic"><h3>Doctor’s clinic</h3><p>Visits, prescriptions and follow-ups for other doctors.</p><em>Coming soon</em></li>
+    <li class="room pharmacy"><h3>Pharmacy</h3><p>Counter bills, batches and expiry.</p><em>Coming soon</em></li>
+    <li class="room wards"><h3>Wards</h3><p>Admission, beds, nursing notes and the discharge bill.</p><em>Coming soon</em></li>
+    <li class="room lab"><h3>Lab</h3><p>Samples, results and printed reports.</p><em>Coming soon</em></li>
+    <li class="room scans"><h3>X-ray and scans</h3><p>Requests, dates and reports.</p><em>Coming soon</em></li>
+    <li class="room theatre"><h3>Operation theatre</h3><p>Bookings, surgery notes and items used.</p><em>Coming soon</em></li>
+    <li class="room icu"><h3>ICU</h3><p>Hourly charts.</p><em>Coming soon</em></li>
+    <li class="room claims"><h3>Insurance claims</h3><p>Approvals, papers and claims.</p><em>Coming soon</em></li>
+    <li class="room desk"><h3>Reception</h3><p>The line, patient records, payments and permissions.</p><em>Comes with every module</em></li>
+  </ul>
+</div></section>
+
+<section class="md-sec" id="records" style="padding-top:0"><div class="md-wrap md-two">
+  <div><h2 class="md-h2">Records stay in the clinic.</h2></div>
+  <dl class="facts">
+    <div><dt>On your devices</dt><dd>Patient records are kept on the clinic’s own phones and computers.</dd></div>
+    <div><dt>Locked</dt><dd>Each person opens the app with their own PIN and sees only what the admin allows.</dd></div>
+    <div><dt>Backup</dt><dd>A locked copy opens only with the clinic’s own recovery code.</dd></div>
+    <div><dt>Lost phone</dt><dd>The clinic takes it off its list, and the other devices stop sharing with it.</dd></div>
+  </dl>
+</div></section>
+
+<section class="md-sec md-stand" id="status"><div class="md-wrap">
+  <h2 class="md-h2">Where it stands today.</h2>
+  <div class="stand">
+    <div><h3>Working in our tests</h3><ul><li>A full dental day, with invented patients</li><li>Several devices sharing one clinic with no internet</li><li>Test versions for Android and Windows</li></ul></div>
+    <div><h3>Next</h3><ul><li>Trials on real phones, computers and printers in a clinic</li><li>Its own site at medical.navts.tech, with prices and downloads</li></ul></div>
+    <div><h3>Coming soon</h3><ul><li>The other modules, one at a time</li><li>iPhone and Mac</li></ul></div>
+  </div>
+</div></section>
+
+<section class="md-last" id="contact"><div class="md-wrap">
+  <h2 class="md-h2">Do you run a clinic?</h2>
+  <!-- MEDICAL-SITE last: swapped for a link to medical.navts.tech once that site is live -->
+  <p class="md-p">Tell us what kind it is and how many people work there. We’ll tell you what is ready for you and what isn’t.</p>
+  <div class="md-actions"><a class="md-btn" href="/contact/">Tell us about your clinic</a><a class="md-link" href="mailto:helpnavts@gmail.com?subject=Medical%20by%20NAVTS">Email us</a></div>
+  <p class="small">Medical is software for keeping a clinic’s records. It isn’t a medical device, and it doesn’t diagnose or decide treatment.</p>
+</div></section>
+</main>
+<footer class="footer"><span>© <span id="year"></span> NAVTS. All rights reserved.</span><span>Medical, a NAVTS product</span><a href="/">NAVTS home</a></footer>
+</div>
+<script src="/script.js?v=navts2026"></script>
+<script>
+/* The two devices in the picture. Everything here is made up and nothing is saved or sent. */
+(function () {
+  var desk = document.getElementById('deskScreen'), chair = document.getElementById('chairScreen');
+  if (!desk || !chair) return;
+  var ALL = [
+    { n: 4, name: 'Asha', about: '35, cleaning', allergy: 'Penicillin' },
+    { n: 5, name: 'Ravi', about: '42, stitches out' },
+    { n: 6, name: 'Kabir', about: '9, check-up' }
+  ];
+  var line = ALL.slice(), inside = null, seen = 0;
+  function row(p) { return '<li><b class="tok">' + p.n + '</b><span>' + p.name + '<small>' + p.about + '</small></span></li>'; }
+  function card(p, came) { return '<div class="pt' + (came ? ' came' : '') + '"><div class="pt-top"><b class="tok">' + p.n + '</b><div><strong>' + p.name + '</strong><span>' + p.about + '</span></div></div>' + (p.allergy ? '<p class="allergy">Allergy: ' + p.allergy + '</p>' : '') + '</div>'; }
+  function head(who, title) { return '<p class="who"><b>' + who + '</b><span>No internet</span></p><h3>' + title + '</h3><div><span class="count">' + line.length + ' waiting</span> <span class="count">' + seen + ' seen</span></div>'; }
+  function draw(moved) {
+    var next = line[0], rest = line.slice(1), d = head('Sister’s phone', 'Queue');
+    if (inside) d += '<p class="label">With the dentist</p>' + '<ul class="wait">' + row(inside) + '</ul>';
+    if (next) {
+      d += '<p class="label">Next in line</p>' + card(next).replace(/<\/div>$/, inside ? '</div>' : '<button type="button" id="sendIn">Send in</button></div>');
+      if (rest.length) d += '<p class="label">Waiting</p><ul class="wait">' + rest.map(row).join('') + '</ul>';
+    } else if (!inside) d += '<p class="label">Next in line</p><div class="free"><b>No one is waiting</b>All three are seen.<button type="button" id="again">Start again</button></div>';
+    var c = head('Dentist’s computer', inside ? 'In the chair' : 'The chair is free') + '<p class="label">With you now</p>';
+    if (inside) c += card(inside, moved === 'in').replace(/<\/div>$/, '<button type="button" id="saveVisit">Save visit</button></div>') + '<p class="calm">Saving the visit fills the day book.</p>';
+    else c += '<div class="free"><b>Nobody yet</b>' + (next ? 'The next patient shows here as soon as the sister sends them in.' : 'The line is empty.') + '</div>';
+    desk.innerHTML = d; chair.innerHTML = c;
+  }
+  document.getElementById('demo').addEventListener('click', function (e) {
+    var id = e.target.id, focus;
+    if (id === 'sendIn') { inside = line.shift(); draw('in'); focus = 'saveVisit'; }
+    else if (id === 'saveVisit') { inside = null; seen++; draw(); focus = line.length ? 'sendIn' : 'again'; }
+    else if (id === 'again') { line = ALL.slice(); seen = 0; draw(); focus = 'sendIn'; }
+    if (focus && document.getElementById(focus)) document.getElementById(focus).focus({ preventScroll: true });
+    /* on a phone the two devices sit one above the other, so follow the patient to the other screen */
+    if (focus && window.matchMedia('(max-width: 620px)').matches) (id === 'sendIn' ? chair : desk).scrollIntoView({ block: 'center', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+  chair.setAttribute('aria-live', 'polite');
+  draw();
+})();
+</script>
+</body></html>
